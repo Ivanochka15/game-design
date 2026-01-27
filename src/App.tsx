@@ -31,16 +31,16 @@ const CARDS: Record<string, Card[]> = {
       title: 'Short reply feels rude',
       description: 'You answered very briefly in a group chat. Some of your friends feel ignored and disrespected.',
       options: [
-        { text: 'A: Defend yourself', consequences: '-2 reputation, +1 network' },
-        { text: 'B: Ignore', consequences: '+1 privacy, -2 network' },
-        { text: 'C: Apologize and clarify', consequences: '+2 network, +1 reputation' }
+        { text: 'Defend yourself', consequences: '-2 reputation, +1 network' },
+        { text: 'Ignore', consequences: '+1 privacy, -2 network' },
+        { text: 'Apologize and clarify', consequences: '+2 network, +1 reputation' }
       ]
     },
     {
       title: 'Bystanders',
       description: 'Your group at a party got filmed when people around suddenly switched to hateful song. It was posted.',
       options: [
-        { text: 'A: Identify aggressors and blame online', consequences: '+2 reputation, -2 network' },
+        { text: 'Identify aggressors and blame online', consequences: '+2 reputation, -2 network' },
         { text: 'B: Ignore', consequences: '-1 privacy, -1 network' },
         { text: 'C: Post that you failed to intervene', consequences: '+2 reputation, -2 network' }
       ]
@@ -49,74 +49,74 @@ const CARDS: Record<string, Card[]> = {
       title: 'Ghosting a friend',
       description: 'A close friend has been messaging you, but you haven\'t responded in weeks. They\'re getting worried.',
       options: [
-        { text: 'A: Continue ignoring', consequences: '-3 network, +1 privacy' },
-        { text: 'B: Send a brief explanation', consequences: '+1 network, +1 reputation' },
-        { text: 'C: Call and apologize properly', consequences: '+3 network, +2 reputation' }
+        { text: 'Continue ignoring', consequences: '-3 network, +1 privacy' },
+        { text: 'Send a brief explanation', consequences: '+1 network, +1 reputation' },
+        { text: 'Call and apologize properly', consequences: '+3 network, +2 reputation' }
       ]
     },
     {
       title: 'Group chat drama',
       description: 'Two friends are arguing in a group chat. Others are taking sides and it\'s getting heated.',
       options: [
-        { text: 'A: Take a side publicly', consequences: '+1 network, -2 reputation' },
-        { text: 'B: Message both privately', consequences: '+2 network, +2 reputation' },
-        { text: 'C: Leave the group', consequences: '-2 network, +2 privacy' }
+        { text: 'Take a side publicly', consequences: '+1 network, -2 reputation' },
+        { text: 'Message both privately', consequences: '+2 network, +2 reputation' },
+        { text: 'Leave the group', consequences: '-2 network, +2 privacy' }
       ]
     },
     {
       title: 'Oversharing online',
       description: 'You posted personal details about your relationship. Your partner feels uncomfortable with the exposure.',
       options: [
-        { text: 'A: Delete and apologize', consequences: '+2 reputation, +1 privacy' },
-        { text: 'B: Defend your right to share', consequences: '-2 reputation, -1 network' },
-        { text: 'C: Make the post private', consequences: '+1 privacy, +1 network' }
+        { text: 'Delete and apologize', consequences: '+2 reputation, +1 privacy' },
+        { text: 'Defend your right to share', consequences: '-2 reputation, -1 network' },
+        { text: 'Make the post private', consequences: '+1 privacy, +1 network' }
       ]
     }
   ],
   blue: [
     {
       title: 'Viral news without context',
-      description: 'You see a story that is everyone is sharing in stories. It looks important but you do not know the context.',
+      description: 'You see a story that everyone is sharing in stories. It looks important but you do not know the context.',
       options: [
-        { text: 'A: Repost this into you story', consequences: '-2 reputation, +1 network' },
-        { text: 'B: Check the sources', consequences: '+2 reputation, -1 network' },
-        { text: 'C: Ignore', consequences: '+1 privacy, -2 network' }
+        { text: 'Repost this into you story', consequences: '-2 reputation, +1 network' },
+        { text: 'Check the sources', consequences: '+2 reputation, -1 network' },
+        { text: 'Ignore', consequences: '+1 privacy, -2 network' }
       ]
     },
     {
       title: 'TikTok money glitch',
       description: 'Viral trend claims a banking "bug" offers free money. Your feed is full with people with loads of cash',
       options: [
-        { text: 'A: Try it and post it', consequences: '+3 network, -3 reputation' },
-        { text: 'B: Post it\'s illegal', consequences: '+2 reputation, -1 network' },
-        { text: 'C: Watch people get rich', consequences: '+2 wellbeing, -1 reputation' }
+        { text: 'Try it and post it', consequences: '+3 network, -3 reputation' },
+        { text: 'Post it\'s illegal', consequences: '+2 reputation, -1 network' },
+        { text: 'Watch people get rich', consequences: '+2 wellbeing, -1 reputation' }
       ]
     },
     {
       title: 'Deepfake celebrity video',
       description: 'A shocking video of a celebrity is going viral. It looks real but something feels off.',
       options: [
-        { text: 'A: Share it immediately', consequences: '-3 reputation, +2 network' },
-        { text: 'B: Research if it\'s real first', consequences: '+3 reputation, -1 network' },
-        { text: 'C: Report it as fake', consequences: '+2 reputation, +1 privacy' }
+        { text: 'Share it immediately', consequences: '-3 reputation, +2 network' },
+        { text: 'Research if it\'s real first', consequences: '+3 reputation, -1 network' },
+        { text: 'Report it as fake', consequences: '+2 reputation, +1 privacy' }
       ]
     },
     {
       title: 'Conspiracy theory thread',
       description: 'Your uncle shares a conspiracy theory. Your family group chat is now debating it intensely.',
       options: [
-        { text: 'A: Share fact-checking links', consequences: '+2 reputation, -2 network' },
-        { text: 'B: Argue your point strongly', consequences: '-1 reputation, -3 network' },
-        { text: 'C: Mute the conversation', consequences: '+2 privacy, -1 network' }
+        { text: 'Share fact-checking links', consequences: '+2 reputation, -2 network' },
+        { text: 'Argue your point strongly', consequences: '-1 reputation, -3 network' },
+        { text: 'Mute the conversation', consequences: '+2 privacy, -1 network' }
       ]
     },
     {
       title: 'Clickbait headline',
       description: 'A sensational headline about your favorite celebrity appears. You haven\'t read the article.',
       options: [
-        { text: 'A: Share with friends immediately', consequences: '-2 reputation, +1 network' },
-        { text: 'B: Read the full article first', consequences: '+2 reputation, 0 network' },
-        { text: 'C: Check multiple sources', consequences: '+3 reputation, -1 network' }
+        { text: 'Share with friends immediately', consequences: '-2 reputation, +1 network' },
+        { text: 'Read the full article first', consequences: '+2 reputation, -1 network' },
+        { text: 'Check multiple sources', consequences: '+3 reputation, -1 network' }
       ]
     }
   ],
@@ -125,92 +125,92 @@ const CARDS: Record<string, Card[]> = {
       title: 'Password leakage',
       description: 'Your group Netflix subscription is now accessible to everyone on the web as hackers post it on a forum.',
       options: [
-        { text: 'A: Let everyone use it', consequences: '+2 network, -2 privacy' },
-        { text: 'B: Friends must call you when they log in', consequences: '+2 privacy, -2 reputation' },
-        { text: 'C: Friends must pay extra to punish traitor', consequences: '+1 privacy, -2 network' }
+        { text: 'Let everyone use it', consequences: '+2 network, -2 privacy' },
+        { text: 'Friends must call you when they log in', consequences: '+2 privacy, -2 reputation' },
+        { text: 'Friends must pay extra to punish traitor', consequences: '+1 privacy, -2 network' }
       ]
     },
     {
       title: 'Location access request',
-      description: 'In some website or in application you were asked to give full time location access.',
+      description: 'You were asked to give full time location access on some website or in application.',
       options: [
-        { text: 'A: Let everyone use it', consequences: '-2 privacy' },
-        { text: 'B: Do not give', consequences: '+2 privacy, -1 reputation' },
-        { text: 'C: Set limit', consequences: '+2 privacy, -1 network' }
+        { text: 'Let everyone use it', consequences: '-2 privacy' },
+        { text: 'Do not give', consequences: '+2 privacy, -1 reputation' },
+        { text: 'Set limit', consequences: '+2 privacy, -1 network' }
       ]
     },
     {
       title: 'Public WiFi login',
       description: 'You need to access your bank account but only public WiFi is available at the café.',
       options: [
-        { text: 'A: Log in anyway, it\'s urgent', consequences: '-3 privacy, +1 network' },
-        { text: 'B: Wait until you have secure connection', consequences: '+3 privacy, -1 network' },
-        { text: 'C: Use mobile data instead', consequences: '+2 privacy, 0 network' }
+        { text: 'Log in anyway, it\'s urgent', consequences: '-3 privacy, +1 network' },
+        { text: 'Wait until you have secure connection', consequences: '+3 privacy, -1 network' },
+        { text: 'Use mobile data instead', consequences: '+2 privacy' }
       ]
     },
     {
       title: 'App permissions request',
       description: 'A fun filter app requests access to your contacts, camera, and microphone.',
       options: [
-        { text: 'A: Grant all permissions', consequences: '-3 privacy, +2 network' },
-        { text: 'B: Deny all and delete app', consequences: '+3 privacy, -1 network' },
-        { text: 'C: Grant only camera access', consequences: '+1 privacy, 0 network' }
+        { text: 'Grant all permissions', consequences: '-3 privacy, +2 network' },
+        { text: 'Deny all and delete app', consequences: '+3 privacy, -1 network' },
+        { text: 'Grant only camera access', consequences: '+1 privacy' }
       ]
     },
     {
       title: 'Data breach notification',
       description: 'You receive an email that your data was leaked in a breach. They suggest changing your password.',
       options: [
-        { text: 'A: Ignore, probably spam', consequences: '-3 privacy, 0 network' },
-        { text: 'B: Change all passwords immediately', consequences: '+3 privacy, 0 network' },
-        { text: 'C: Check if email is legitimate first', consequences: '+2 privacy, +1 reputation' }
+        { text: 'Ignore, probably spam', consequences: '-3 privacy' },
+        { text: 'Change all passwords immediately', consequences: '+3 privacy' },
+        { text: 'Check if email is legitimate first', consequences: '+2 privacy, +1 reputation' }
       ]
     }
   ],
   green: [
     {
       title: 'Paid promotion offer',
-      description: 'You are asked to advertise something online. You do not know is it honest or good.',
+      description: 'You are asked to advertise something online. You do not know if it is actually good.',
       options: [
-        { text: 'A: Say no', consequences: '+2 privacy, -2 network' },
-        { text: 'B: Accept and promote', consequences: '-2 reputation, +1 network' },
-        { text: 'C: Check ad and then decide', consequences: '+1 privacy, -1 network' }
+        { text: 'Say no', consequences: '+2 privacy, -2 network' },
+        { text: 'Accept and promote', consequences: '-2 reputation, +1 network' },
+        { text: 'Check ad and then decide', consequences: '+1 privacy, -1 network' }
       ]
     },
     {
       title: 'Hiding negative feedback',
       description: 'You are asked to hide some negative comments online.',
       options: [
-        { text: 'A: Ignore', consequences: '-1 network' },
-        { text: 'B: Remove comments', consequences: '-2 reputation, +2 network' },
-        { text: 'C: Say no', consequences: '+2 privacy, -2 network' }
+        { text: 'Ignore', consequences: '-1 network' },
+        { text: 'Remove comments', consequences: '-2 reputation, +2 network' },
+        { text: 'Say no', consequences: '+2 privacy, -2 network' }
       ]
     },
     {
       title: 'Influencer scam promotion',
       description: 'An influencer you follow is promoting a "get rich quick" scheme. It seems too good to be true.',
       options: [
-        { text: 'A: Sign up through their link', consequences: '-3 reputation, -2 privacy' },
-        { text: 'B: Report the post', consequences: '+3 reputation, -1 network' },
-        { text: 'C: Unfollow silently', consequences: '+1 privacy, 0 network' }
+        { text: 'Sign up through their link', consequences: '-3 reputation, -2 privacy' },
+        { text: 'Report the post', consequences: '+3 reputation, -1 network' },
+        { text: 'Unfollow silently', consequences: '+1 privacy' }
       ]
     },
     {
       title: 'Fake follower offer',
       description: 'A service offers to boost your follower count by 10,000 for a small fee.',
       options: [
-        { text: 'A: Buy the followers', consequences: '-2 reputation, +2 network' },
-        { text: 'B: Decline and report', consequences: '+2 reputation, 0 network' },
-        { text: 'C: Grow organically instead', consequences: '+3 reputation, -1 network' }
+        { text: 'Buy the followers', consequences: '-2 reputation, +2 network' },
+        { text: 'Decline and report', consequences: '+2 reputation' },
+        { text: 'Grow organically instead', consequences: '+3 reputation, -1 network' }
       ]
     },
     {
       title: 'Product review request',
       description: 'A company offers free products if you post a positive review, regardless of quality.',
       options: [
-        { text: 'A: Accept and post positive', consequences: '-3 reputation, +1 network' },
-        { text: 'B: Accept but review honestly', consequences: '+2 reputation, -1 network' },
-        { text: 'C: Decline the offer', consequences: '+3 reputation, -2 network' }
+        { text: 'Accept and post positive', consequences: '-3 reputation, +1 network' },
+        { text: 'Accept but review honestly', consequences: '+2 reputation, -1 network' },
+        { text: 'Decline the offer', consequences: '+3 reputation, -2 network' }
       ]
     }
   ],
@@ -219,45 +219,45 @@ const CARDS: Record<string, Card[]> = {
       title: 'Too much screen time',
       description: 'You realised that you have been online fro a long time. Your body needs some rest.',
       options: [
-        { text: 'A: Set up limits', consequences: '+2 harmony, -1 network' },
-        { text: 'B: Keep scrolling', consequences: '-2 harmony' },
-        { text: 'C: Take a break', consequences: '+1 harmony' }
+        { text: 'Set up limits', consequences: '+2 harmony, -1 network' },
+        { text: 'Keep scrolling', consequences: '-2 harmony' },
+        { text: 'Take a break', consequences: '+1 harmony' }
       ]
     },
     {
       title: 'Feeling overloaded',
-      description: 'You always online and immidiatly answer to every message. You notice that this affecting your mood',
+      description: 'You are always online and immediately answer to every message. You notice that this is affecting your mood',
       options: [
-        { text: 'A: Stay active more', consequences: '-2 harmony, +1 network' },
-        { text: 'B: Chose what really metters', consequences: '+2 harmony' },
-        { text: 'C: Take a digital break', consequences: '+3 harmony, -2 network' }
+        { text: 'Stay active more', consequences: '-2 harmony, +1 network' },
+        { text: 'Chose what really metters', consequences: '+2 harmony' },
+        { text: 'Take a digital break', consequences: '+3 harmony, -2 network' }
       ]
     },
     {
       title: 'Social media comparison',
       description: 'Scrolling through feeds makes you feel your life isn\'t as exciting as others\'. You feel down.',
       options: [
-        { text: 'A: Post something impressive too', consequences: '-2 harmony, +2 network' },
-        { text: 'B: Remind yourself it\'s curated', consequences: '+2 harmony, 0 network' },
-        { text: 'C: Take a break from social media', consequences: '+3 harmony, -1 network' }
+        { text: 'Post something impressive too', consequences: '-2 harmony, +2 network' },
+        { text: 'Remind yourself it\'s curated', consequences: '+2 harmony' },
+        { text: 'Take a break from social media', consequences: '+3 harmony, -1 network' }
       ]
     },
     {
       title: 'Sleep vs. scrolling',
       description: 'It\'s late at night. You know you should sleep, but your feed is so interesting.',
       options: [
-        { text: 'A: Just five more minutes (repeat)', consequences: '-3 harmony, +1 network' },
-        { text: 'B: Set a timer and stick to it', consequences: '+2 harmony, 0 network' },
-        { text: 'C: Put phone away immediately', consequences: '+3 harmony, -1 network' }
+        { text: 'Just five more minutes (repeat)', consequences: '-3 harmony, +1 network' },
+        { text: 'Set a timer and stick to it', consequences: '+2 harmony' },
+        { text: 'Put phone away immediately', consequences: '+3 harmony, -1 network' }
       ]
     },
     {
       title: 'Online argument stress',
       description: 'Someone is wrong on the internet and you\'ve been arguing for an hour. You\'re getting stressed.',
       options: [
-        { text: 'A: Continue until you win', consequences: '-3 harmony, -1 reputation' },
-        { text: 'B: Agree to disagree', consequences: '+2 harmony, +1 reputation' },
-        { text: 'C: Stop responding', consequences: '+3 harmony, -1 network' }
+        { text: 'Continue until you win', consequences: '-3 harmony, -1 reputation' },
+        { text: 'Agree to disagree', consequences: '+2 harmony, +1 reputation' },
+        { text: 'Stop responding', consequences: '+3 harmony, -1 network' }
       ]
     }
   ]
